@@ -1251,7 +1251,8 @@
       font-size: 9px;
     }
 
-    .card-fields {
+    .card-fields,
+    .gcash-fields {
       display: grid;
       grid-template-columns: 1fr 1fr;
       gap: 11px;
@@ -1262,7 +1263,8 @@
       background: #fff;
     }
 
-    .card-fields[hidden] { display: none; }
+    .card-fields[hidden],
+    .gcash-fields[hidden] { display: none; }
 
     .checkout-summary {
       position: sticky;
@@ -1945,6 +1947,18 @@
                   <span class="payment-option-detail">Demo option</span>
                 </label>
                 <label class="payment-option">
+                  <input type="radio" name="paymentMethod" value="gcash">
+                  <span>GCash</span>
+                  <span class="payment-option-detail">Simulated demo</span>
+                </label>
+                <div class="gcash-fields" id="gcash-fields" hidden>
+                  <div class="checkout-field span-two">
+                    <label for="gcash-number">GCash mobile number</label>
+                    <input id="gcash-number" name="gcashNumber" type="tel" inputmode="tel" autocomplete="off" placeholder="09XXXXXXXXX or +639XXXXXXXXX" pattern="(09|\+639)[0-9]{9}" aria-describedby="gcash-hint" required disabled>
+                    <p class="checkout-secure-note" id="gcash-hint">Use a sample Philippine number only. No payment will be sent.</p>
+                  </div>
+                </div>
+                <label class="payment-option">
                   <input type="radio" name="paymentMethod" value="cod">
                   <span>Cash on delivery</span>
                   <span class="payment-option-detail">Pay when it arrives</span>
@@ -2049,6 +2063,7 @@
     const checkoutMessage = document.getElementById("checkout-message");
     const orderConfirmation = document.getElementById("order-confirmation");
     const cardFields = document.getElementById("card-fields");
+    const gcashFields = document.getElementById("gcash-fields");
     const products = [
       { id: "pearl-drops", name: "Pearl Glow Drop Earrings", category: "Jewelry", price: 18.00, original: 24.00, rating: "4.9", reviews: 128, badge: "Bestseller", symbol: "✧", bg: "#f4e3df", color: "#b27879", image: "https://images.unsplash.com/photo-1611652022419-a9419f74343d?auto=format&fit=crop&w=720&q=82" },
       { id: "bow-clip", name: "Blush Flower Hair Clip", category: "Hair", price: 12.50, original: 16.00, rating: "4.8", reviews: 84, badge: "Just in", symbol: "♧", bg: "#e9e9df", color: "#878c6d", image: "https://api.openverse.org/v1/images/96e0edf4-13aa-4b75-9013-f6b2cd2c791c/thumb/", credit: "Bellafaye Garden", creditUrl: "https://www.flickr.com/photos/51796626@N03/11003127826", license: "CC BY 2.0", licenseUrl: "https://creativecommons.org/licenses/by/2.0/" },
@@ -2414,10 +2429,16 @@
     });
 
     function updatePaymentFields() {
-      const cardSelected = checkoutForm.querySelector('input[name="paymentMethod"]:checked').value === "card";
+      const selectedMethod = checkoutForm.querySelector('input[name="paymentMethod"]:checked').value;
+      const cardSelected = selectedMethod === "card";
+      const gcashSelected = selectedMethod === "gcash";
       cardFields.hidden = !cardSelected;
       cardFields.querySelectorAll("input").forEach((input) => {
         input.disabled = !cardSelected;
+      });
+      gcashFields.hidden = !gcashSelected;
+      gcashFields.querySelectorAll("input").forEach((input) => {
+        input.disabled = !gcashSelected;
       });
     }
 
@@ -2432,8 +2453,9 @@
       const firstName = formData.get("firstName");
       const paymentMethod = formData.get("paymentMethod");
       const paymentLabels = {
-        card: "Credit or debit card",
-        paypal: "PayPal",
+        card: "Credit or debit card (simulated)",
+        paypal: "PayPal (simulated)",
+        gcash: "GCash (simulated)",
         cod: "Cash on delivery"
       };
 
