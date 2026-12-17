@@ -920,6 +920,303 @@
 
     .store-footer a { color: #98717e; }
 
+    .store-app.account-view .store-header { grid-template-columns: 1fr auto; }
+    .store-app.account-view .store-search { display: none; }
+
+    .account-page {
+      width: min(1120px, calc(100% - 48px));
+      margin: 0 auto;
+      padding: 28px 0 64px;
+    }
+
+    .account-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 25px 28px;
+      border: 1px solid #f0e2e6;
+      border-radius: 12px;
+      background: linear-gradient(110deg, #f8e9ed, #fff8f8 78%);
+    }
+
+    .account-profile {
+      display: flex;
+      align-items: center;
+      min-width: 0;
+      gap: 15px;
+    }
+
+    .account-profile > div { min-width: 0; }
+
+    .account-avatar {
+      display: grid;
+      flex: 0 0 auto;
+      width: 54px;
+      height: 54px;
+      place-items: center;
+      border: 1px solid #e8c1c8;
+      border-radius: 50%;
+      background: #fff;
+      color: #b95772;
+      font: 24px var(--serif);
+    }
+
+    .account-kicker {
+      margin: 0 0 5px;
+      color: #a64e68;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .account-title {
+      margin: 0;
+      color: #3c2b31;
+      font: 400 28px/1.15 var(--serif);
+      letter-spacing: -.03em;
+    }
+
+    .account-email {
+      margin: 5px 0 0;
+      overflow-wrap: anywhere;
+      color: #806b72;
+      font-size: 10px;
+    }
+
+    .account-sign-out {
+      flex: 0 0 auto;
+      padding: 9px 14px;
+      border: 1px solid #ead4da;
+      border-radius: 5px;
+      background: rgba(255,255,255,.82);
+      color: #805c68;
+      cursor: pointer;
+      font: inherit;
+      font-size: 10px;
+    }
+
+    .account-sign-out:hover { background: #fff; }
+
+    .account-dashboard-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, .8fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .account-card {
+      min-width: 0;
+      padding: 21px;
+      border: 1px solid #f0e7e9;
+      border-radius: 9px;
+      background: #fff;
+      box-shadow: 0 8px 26px rgba(105, 61, 69, .035);
+    }
+
+    .account-section-heading {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .account-section-heading h2 {
+      margin: 0;
+      color: #49393e;
+      font: 400 21px/1.2 var(--serif);
+    }
+
+    .account-section-heading p {
+      margin: 5px 0 0;
+      color: #98878c;
+      font-size: 9px;
+      line-height: 1.5;
+    }
+
+    .account-text-button {
+      flex: 0 0 auto;
+      padding: 3px 0;
+      border: 0;
+      background: transparent;
+      color: #a64e68;
+      cursor: pointer;
+      font: inherit;
+      font-size: 9px;
+      font-weight: 650;
+    }
+
+    .account-status-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .account-status {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      align-items: center;
+      gap: 7px;
+      padding: 12px 5px;
+      border: 1px solid #f3eaec;
+      border-radius: 7px;
+      background: #fffdfd;
+      color: #6f5c63;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    .account-status:hover {
+      border-color: #e5c4cd;
+      background: #fff8fa;
+    }
+
+    .account-status-icon {
+      display: grid;
+      width: 32px;
+      height: 32px;
+      place-items: center;
+      border-radius: 50%;
+      background: #f9edf0;
+      color: #b95772;
+      font-size: 15px;
+    }
+
+    .account-status-count {
+      color: #49393e;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .account-status-label {
+      font-size: 8px;
+      text-align: center;
+    }
+
+    .account-message {
+      min-height: 34px;
+      margin: 12px 0 0;
+      color: #938187;
+      font-size: 9px;
+      line-height: 1.55;
+    }
+
+    .account-shortcuts {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 9px;
+    }
+
+    .account-shortcut {
+      display: flex;
+      min-height: 78px;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+      gap: 5px;
+      padding: 11px;
+      border: 1px solid #f1e8ea;
+      border-radius: 7px;
+      background: #fffdfd;
+      color: #59464c;
+      cursor: pointer;
+      font: inherit;
+      text-align: left;
+      text-decoration: none;
+    }
+
+    .account-shortcut:hover { background: #fff7f9; }
+
+    .account-shortcut-icon {
+      color: #bd617a;
+      font-size: 15px;
+    }
+
+    .account-shortcut strong {
+      font-size: 9px;
+      font-weight: 650;
+    }
+
+    .account-shortcut small {
+      color: #9a8b8d;
+      font-size: 8px;
+      line-height: 1.4;
+    }
+
+    .account-picks-card { grid-column: 1 / -1; }
+
+    .account-picks {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .account-pick {
+      min-width: 0;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid #f1e7e9;
+      border-radius: 7px;
+      background: #fff;
+      color: #49393e;
+      cursor: pointer;
+      font: inherit;
+      text-align: left;
+    }
+
+    .account-pick:hover { border-color: #d9aab7; }
+
+    .account-pick-art {
+      display: grid;
+      aspect-ratio: 1.25;
+      overflow: hidden;
+      place-items: center;
+      background: var(--product-bg, #f5e8e8);
+      color: var(--symbol-color, #a96076);
+      font: 34px var(--serif);
+    }
+
+    .account-pick-art img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .account-pick-info {
+      display: block;
+      padding: 9px;
+    }
+
+    .account-pick-name,
+    .account-pick-price { display: block; }
+
+    .account-pick-name {
+      overflow: hidden;
+      font-size: 8px;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .account-pick-price {
+      margin-top: 5px;
+      color: #a64e68;
+      font-size: 9px;
+      font-weight: 700;
+    }
+
+    .account-preview-note {
+      margin: 13px 0 0;
+      color: #9a8b8d;
+      font-size: 8px;
+      line-height: 1.5;
+      text-align: center;
+    }
+
+    .mobile-tabbar { display: none; }
+
     .cart-overlay {
       position: fixed;
       z-index: 10;
@@ -1661,6 +1958,54 @@
       .product-name { font-size: 10px; }
       .product-price { font-size: 11px; }
       .add-to-bag { padding: 6px 8px; font-size: 8px; }
+
+      .store-app.account-view .store-header { grid-template-columns: 1fr auto; }
+      .account-page { width: calc(100% - 28px); padding: 16px 0 90px; }
+      .account-banner { gap: 10px; padding: 16px 14px; }
+      .account-profile { gap: 10px; }
+      .account-avatar { width: 43px; height: 43px; font-size: 20px; }
+      .account-title { font-size: 22px; }
+      .account-email { max-width: 190px; font-size: 8px; }
+      .account-sign-out { padding: 8px 9px; font-size: 8px; }
+      .account-dashboard-grid { grid-template-columns: 1fr; gap: 11px; margin-top: 11px; }
+      .account-card { padding: 16px 13px; }
+      .account-section-heading h2 { font-size: 19px; }
+      .account-status-grid { gap: 5px; }
+      .account-status { gap: 6px; padding: 9px 3px; }
+      .account-status-label { font-size: 7px; }
+      .account-picks { grid-template-columns: repeat(4, minmax(112px, 1fr)); gap: 9px; overflow-x: auto; padding-bottom: 4px; }
+      .mobile-tabbar {
+        position: fixed;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        z-index: 5;
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        min-height: 58px;
+        padding: 5px 8px max(5px, env(safe-area-inset-bottom));
+        border-top: 1px solid #efe4e7;
+        background: rgba(255,255,255,.97);
+        box-shadow: 0 -5px 18px rgba(80, 48, 57, .06);
+      }
+
+      .mobile-tabbar button {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 3px;
+        border: 0;
+        background: transparent;
+        color: #8c777e;
+        cursor: pointer;
+        font: inherit;
+        font-size: 8px;
+      }
+
+      .mobile-tabbar button[aria-current="page"] { color: #b95772; }
+      .mobile-tab-icon { font-size: 17px; line-height: 1; }
+      .store-footer { padding-bottom: 76px; }
     }
 
     @media (max-width: 380px) {
@@ -1773,9 +2118,9 @@
         <span class="search-icon" aria-hidden="true">⌕</span>
       </label>
       <div class="store-actions">
-        <button class="store-action" id="account-button" type="button" aria-label="Sign out of demo account">
-          <span class="store-action-icon" aria-hidden="true">↪</span>
-          <span class="store-action-label">Sign out</span>
+        <button class="store-action" id="account-button" type="button" aria-label="Open my account">
+          <span class="store-action-icon" aria-hidden="true">♡</span>
+          <span class="store-action-label">My account</span>
         </button>
         <button class="store-action cart-action" id="open-cart" type="button" aria-label="Shopping bag, 0 items">
           <span class="store-action-icon" aria-hidden="true">♧</span>
@@ -1784,7 +2129,7 @@
         </button>
       </div>
     </header>
-    <nav class="store-nav" aria-label="Shop departments">
+    <nav class="store-nav" id="store-nav" aria-label="Shop departments">
       <button class="active" type="button" data-category="All">New in</button>
       <button type="button" data-category="Clothing">Clothing</button>
       <button type="button" data-category="Jewelry">Jewelry</button>
@@ -1793,7 +2138,7 @@
       <button type="button" data-category="Sunglasses">Sunglasses</button>
       <button type="button" data-category="All">Clothing + accessories</button>
     </nav>
-    <main class="store-content">
+    <main class="store-content" id="store-content">
       <section class="store-hero" aria-labelledby="hero-title">
         <div class="hero-copy">
           <p class="hero-kicker">The feel-good wardrobe edit</p>
@@ -1828,7 +2173,105 @@
         <div class="product-grid" id="product-grid" aria-live="polite"></div>
       </section>
     </main>
-    <footer class="store-footer">Solace Essential · Clothes and little things, made to feel like you. Photo sources and licenses are linked on product listings.</footer>
+    <main class="account-page" id="account-page" hidden>
+      <section class="account-banner" aria-labelledby="account-title">
+        <div class="account-profile">
+          <span class="account-avatar" id="account-avatar" aria-hidden="true">S</span>
+          <div>
+            <p class="account-kicker">Your Solace account</p>
+            <h1 class="account-title" id="account-title">Hello, <span id="account-name">Solace member</span></h1>
+            <p class="account-email" id="account-email"></p>
+          </div>
+        </div>
+        <button class="account-sign-out" id="sign-out-button" type="button">Sign out</button>
+      </section>
+
+      <div class="account-dashboard-grid">
+        <section class="account-card" aria-labelledby="purchases-title">
+          <div class="account-section-heading">
+            <div>
+              <h2 id="purchases-title">My purchases</h2>
+              <p>Order updates at a glance</p>
+            </div>
+            <button class="account-text-button" type="button" data-order-status="history">View history&nbsp;›</button>
+          </div>
+          <div class="account-status-grid">
+            <button class="account-status" type="button" data-order-status="pay">
+              <span class="account-status-icon" aria-hidden="true">$</span>
+              <span class="account-status-count">0</span>
+              <span class="account-status-label">To pay</span>
+            </button>
+            <button class="account-status" type="button" data-order-status="ship">
+              <span class="account-status-icon" aria-hidden="true">▣</span>
+              <span class="account-status-count">0</span>
+              <span class="account-status-label">To ship</span>
+            </button>
+            <button class="account-status" type="button" data-order-status="receive">
+              <span class="account-status-icon" aria-hidden="true">⌂</span>
+              <span class="account-status-count">0</span>
+              <span class="account-status-label">To receive</span>
+            </button>
+            <button class="account-status" type="button" data-order-status="review">
+              <span class="account-status-icon" aria-hidden="true">☆</span>
+              <span class="account-status-count">0</span>
+              <span class="account-status-label">To review</span>
+            </button>
+          </div>
+          <p class="account-message" id="account-message" role="status" aria-live="polite">This storefront preview doesn’t save order history. You can still browse and try the simulated checkout.</p>
+        </section>
+
+        <section class="account-card" aria-labelledby="account-shortcuts-title">
+          <div class="account-section-heading">
+            <div>
+              <h2 id="account-shortcuts-title">Your shortcuts</h2>
+              <p>Keep your everyday shopping close</p>
+            </div>
+          </div>
+          <div class="account-shortcuts">
+            <button class="account-shortcut" type="button" data-account-action="saved">
+              <span class="account-shortcut-icon" aria-hidden="true">♡</span>
+              <strong>Saved finds</strong>
+              <small id="saved-count">0 saved this visit</small>
+            </button>
+            <button class="account-shortcut" type="button" data-account-action="payments">
+              <span class="account-shortcut-icon" aria-hidden="true">◉</span>
+              <strong>Payment options</strong>
+              <small>GCash, card, PayPal, or COD</small>
+            </button>
+            <button class="account-shortcut" type="button" data-account-action="delivery">
+              <span class="account-shortcut-icon" aria-hidden="true">⌖</span>
+              <strong>Delivery details</strong>
+              <small>Entered at checkout</small>
+            </button>
+            <a class="account-shortcut" href="mailto:hello@solaceessential.com?subject=Solace%20Essential%20support">
+              <span class="account-shortcut-icon" aria-hidden="true">?</span>
+              <strong>Help &amp; support</strong>
+              <small>Contact the Solace team</small>
+            </a>
+          </div>
+          <p class="account-preview-note">Preview only: account sign-in is browser-local and saved finds last for this visit. Orders and payments are not processed or stored.</p>
+        </section>
+
+        <section class="account-card account-picks-card" aria-labelledby="account-picks-title">
+          <div class="account-section-heading">
+            <div>
+              <h2 id="account-picks-title">Picked for you</h2>
+              <p>A few lovely finds from our latest edit</p>
+            </div>
+            <button class="account-text-button" id="browse-finds-button" type="button">Browse all&nbsp;›</button>
+          </div>
+          <div class="account-picks" id="account-picks"></div>
+        </section>
+      </div>
+    </main>
+    <footer class="store-footer" id="store-footer">Solace Essential · Clothes and little things, made to feel like you. Photo sources and licenses are linked on product listings.</footer>
+
+    <nav class="mobile-tabbar" aria-label="Main navigation">
+      <button type="button" data-mobile-view="shop" aria-current="page"><span class="mobile-tab-icon" aria-hidden="true">⌂</span>Shop</button>
+      <button type="button" data-mobile-view="categories"><span class="mobile-tab-icon" aria-hidden="true">☷</span>Categories</button>
+      <button type="button" data-mobile-view="bag" id="mobile-bag-button"><span class="mobile-tab-icon" aria-hidden="true">♧</span>Bag</button>
+      <button type="button" data-mobile-view="account"><span class="mobile-tab-icon" aria-hidden="true">♡</span>Me</button>
+    </nav>
 
     <div class="cart-overlay" id="cart-overlay" hidden>
       <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title">
@@ -2050,6 +2493,15 @@
     const loginScreen = document.getElementById("login-screen");
     const loginShell = loginScreen.closest(".page-shell");
     const storefront = document.getElementById("storefront");
+    const storeNav = document.getElementById("store-nav");
+    const storeContent = document.getElementById("store-content");
+    const storeFooter = document.getElementById("store-footer");
+    const accountPage = document.getElementById("account-page");
+    const accountNameOutput = document.getElementById("account-name");
+    const accountEmailOutput = document.getElementById("account-email");
+    const accountAvatar = document.getElementById("account-avatar");
+    const accountMessage = document.getElementById("account-message");
+    const accountPicks = document.getElementById("account-picks");
     const productGrid = document.getElementById("product-grid");
     const searchInput = document.getElementById("store-search");
     const cartOverlay = document.getElementById("cart-overlay");
@@ -2094,6 +2546,8 @@
     const bag = new Map();
     const favorites = new Set();
     let activeCategory = "All";
+    let activeMobileView = "shop";
+    let previousMobileView = "shop";
 
     document.querySelectorAll("[data-password-toggle]").forEach((toggle) => {
       toggle.addEventListener("click", () => {
@@ -2191,11 +2645,49 @@
       return difference === 0;
     }
 
-    function enterStorefront() {
+    function setActiveMobileView(view) {
+      activeMobileView = view;
+      document.querySelectorAll(".mobile-tabbar [data-mobile-view]").forEach((button) => {
+        if (button.dataset.mobileView === view) button.setAttribute("aria-current", "page");
+        else button.removeAttribute("aria-current");
+      });
+    }
+
+    function showShopView(tab = "shop") {
+      storefront.classList.remove("account-view");
+      accountPage.hidden = true;
+      storeNav.hidden = false;
+      storeContent.hidden = false;
+      storeFooter.hidden = false;
+      document.title = "Shop clothes & accessories | Solace Essential";
+      setActiveMobileView(tab);
+    }
+
+    function showAccountPage() {
+      storefront.classList.add("account-view");
+      storeNav.hidden = true;
+      storeContent.hidden = true;
+      storeFooter.hidden = true;
+      accountPage.hidden = false;
+      document.title = "My account | Solace Essential";
+      document.getElementById("saved-count").textContent =
+        `${favorites.size} saved ${favorites.size === 1 ? "find" : "finds"} this visit`;
+      accountMessage.textContent = "This storefront preview doesn’t save order history. You can still browse and try the simulated checkout.";
+      renderAccountPicks();
+      setActiveMobileView("account");
+      window.scrollTo({ top: 0 });
+    }
+
+    function enterStorefront(name, email) {
+      const displayName = name.trim() || "Solace member";
+      accountNameOutput.textContent = displayName;
+      accountEmailOutput.textContent = email;
+      accountAvatar.textContent = displayName.charAt(0).toUpperCase();
       loginShell.hidden = true;
       storefront.hidden = false;
-      document.title = "Shop clothes & accessories | Solace Essential";
+      showShopView();
       renderProducts();
+      renderAccountPicks();
     }
 
     document.getElementById("show-signup").addEventListener("click", showSignupForm);
@@ -2263,7 +2755,7 @@
 
       const email = emailInput.value.trim().toLowerCase();
       if (email === demoEmail && passwordInput.value === demoPassword) {
-        enterStorefront();
+        enterStorefront("Solace Guest", demoEmail);
         return;
       }
 
@@ -2272,7 +2764,7 @@
         if (account) {
           const enteredHash = await hashPassword(passwordInput.value, account.salt);
           if (hashesMatch(enteredHash, account.passwordHash)) {
-            enterStorefront();
+            enterStorefront(account.name, account.email);
             return;
           }
         }
@@ -2309,6 +2801,19 @@
             </div>
           </div>
         </article>`).join("") : '<p class="empty-results">No accessories found. Try another search or category.</p>';
+    }
+
+    function renderAccountPicks() {
+        accountPicks.innerHTML = products.slice(0, 4).map((product) => `
+          <button class="account-pick" type="button" data-account-pick="${product.id}">
+            <span class="account-pick-art" style="--product-bg:${product.bg};--symbol-color:${product.color}">
+              ${product.image ? `<img src="${product.image}" alt="">` : product.symbol}
+            </span>
+            <span class="account-pick-info">
+              <span class="account-pick-name">${product.name}</span>
+              <span class="account-pick-price">$${product.price.toFixed(2)}</span>
+            </span>
+          </button>`).join("");
     }
 
     function updateBag() {
@@ -2396,19 +2901,90 @@
       }
     });
 
+    accountPage.addEventListener("click", (event) => {
+      const orderButton = event.target.closest("[data-order-status]");
+      if (orderButton) {
+        accountMessage.textContent = "No demo orders are saved here. Orders placed through the simulated checkout won’t appear in order history.";
+        return;
+      }
+
+      const actionButton = event.target.closest("[data-account-action]");
+      if (actionButton) {
+        const messages = {
+          payments: "Checkout is simulated. Choose cash on delivery, GCash, card, or PayPal; no payment is actually processed.",
+          delivery: "Add your name, phone, and delivery address at checkout. These details aren’t saved by this browser-only preview.",
+          saved: favorites.size
+            ? `You have ${favorites.size} saved ${favorites.size === 1 ? "find" : "finds"} for this visit.`
+            : "No saved finds yet. Tap the heart on a product to save it during this visit."
+        };
+        accountMessage.textContent = messages[actionButton.dataset.accountAction];
+        return;
+      }
+
+      const pickButton = event.target.closest("[data-account-pick]");
+      if (!pickButton) return;
+      const product = products.find((item) => item.id === pickButton.dataset.accountPick);
+      if (!product) return;
+      activeCategory = "All";
+      searchInput.value = product.name;
+      document.querySelectorAll("[data-category]").forEach((button) => {
+        button.classList.toggle("active", button.dataset.category === activeCategory);
+      });
+      showShopView();
+      renderProducts();
+      document.getElementById("new-arrivals").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.getElementById("browse-finds-button").addEventListener("click", () => {
+      activeCategory = "All";
+      searchInput.value = "";
+      document.querySelectorAll("[data-category]").forEach((button) => {
+        button.classList.toggle("active", button.dataset.category === activeCategory);
+      });
+      showShopView();
+      renderProducts();
+      document.getElementById("new-arrivals").scrollIntoView({ behavior: "smooth", block: "start" });
+    });
+
+    document.querySelectorAll(".mobile-tabbar [data-mobile-view]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const view = button.dataset.mobileView;
+        if (view === "account") {
+          showAccountPage();
+          return;
+        }
+        if (view === "bag") {
+          document.getElementById("open-cart").click();
+          return;
+        }
+        showShopView(view);
+        if (view === "categories") {
+          document.getElementById("new-arrivals").scrollIntoView({ behavior: "smooth", block: "start" });
+        } else {
+          window.scrollTo({ top: 0 });
+        }
+      });
+    });
+
     document.getElementById("open-cart").addEventListener("click", () => {
       updateBag();
+      previousMobileView = activeMobileView === "bag" ? "shop" : activeMobileView;
       cartOverlay.hidden = false;
+      setActiveMobileView("bag");
       document.getElementById("close-cart").focus();
     });
 
     document.getElementById("close-cart").addEventListener("click", () => {
       cartOverlay.hidden = true;
+      setActiveMobileView(previousMobileView);
       document.getElementById("open-cart").focus();
     });
 
     cartOverlay.addEventListener("click", (event) => {
-      if (event.target === cartOverlay) cartOverlay.hidden = true;
+      if (event.target === cartOverlay) {
+        cartOverlay.hidden = true;
+        setActiveMobileView(previousMobileView);
+      }
       const actionButton = event.target.closest("[data-cart-action]");
       if (!actionButton) return;
       const { productId, cartAction } = actionButton.dataset;
@@ -2433,6 +3009,7 @@
       checkoutScreen.hidden = true;
       cartOverlay.hidden = false;
       updateBag();
+      setActiveMobileView("bag");
       document.getElementById("close-cart").focus();
     });
 
@@ -2507,9 +3084,12 @@
       window.scrollTo({ top: 0 });
     });
 
-    document.getElementById("account-button").addEventListener("click", () => {
+    document.getElementById("account-button").addEventListener("click", showAccountPage);
+
+    document.getElementById("sign-out-button").addEventListener("click", () => {
       storefront.hidden = true;
       loginShell.hidden = false;
+      showShopView();
       document.title = "Sign in | Solace Essential";
       loginForm.reset();
       showLoginForm("");
@@ -2519,6 +3099,7 @@
     document.addEventListener("keydown", (event) => {
       if (event.key === "Escape" && !cartOverlay.hidden) {
         cartOverlay.hidden = true;
+        setActiveMobileView(previousMobileView);
         document.getElementById("open-cart").focus();
       } else if (event.key === "Escape" && !checkoutScreen.hidden) {
         checkoutScreen.hidden = true;
